@@ -1,0 +1,1 @@
+0 2 * * * root /usr/local/sbin/ts-backup.sh >> /var/log/ts-backup.log 2>&1

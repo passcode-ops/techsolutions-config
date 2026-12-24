@@ -1,0 +1,6 @@
+$TTL 86400
+@   IN SOA srv1.techsolutions.lan. admin.techsolutions.lan. (
+        2026122201 3600 900 604800 86400 )
+@   IN NS  srv1.techsolutions.lan.
+1   IN PTR adminpc.techsolutions.lan.
+2   IN PTR srv1.techsolutions.lan.

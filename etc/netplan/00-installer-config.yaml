@@ -1,0 +1,22 @@
+# This is the network config written by 'subiquity'
+network:
+  ethernets:
+    ens33:
+      dhcp4: true
+      dhcp6: true
+      match:
+        macaddress: 00:0c:29:8a:ab:be
+      set-name: ens33
+
+    ens34:
+      accept-ra: true
+      dhcp4: true
+      dhcp6: true
+
+    ens37:
+      dhcp4: false
+      dhcp6: false
+      addresses:
+        - 192.168.10.2/24
+
+  version: 2

@@ -1,0 +1,13 @@
+[DEFAULT]
+bantime = 10m
+findtime = 10m
+maxretry = 5
+banaction = ufw
+
+[sshd]
+enabled = true
+
+[nginx-http-auth]
+enabled = true
+backend = auto
+logpath = /var/log/nginx/error.log

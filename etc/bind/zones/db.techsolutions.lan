@@ -1,0 +1,10 @@
+$TTL 86400
+@      IN SOA srv1.techsolutions.lan. admin.techsolutions.lan. (
+           2026122201 3600 900 604800 86400 )
+@      IN NS    srv1.techsolutions.lan.
+@      IN MX 10 mail.techsolutions.lan.
+srv1   IN A     192.168.10.2
+mail   IN A     192.168.10.2
+adminpc IN A    192.168.10.1
+www    IN CNAME srv1
+files  IN CNAME srv1
