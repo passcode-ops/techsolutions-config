@@ -11,5 +11,4 @@ server {
     root /var/www/techsolutions;
     index index.html;
     location /admin/ { auth_basic "Admin"; auth_basic_user_file /etc/nginx/.htpasswd; }
-    location /admin/ { auth_basic "Admin"; auth_basic_user_file /etc/nginx/.htpasswd; }
 }
