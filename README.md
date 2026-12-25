@@ -66,7 +66,7 @@ sudo netplan apply
 ### 2. Get the files and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/techsolutions-config.git
+git clone https://github.com/passcode-ops/techsolutions-config.git
 cd techsolutions-config
 sudo apt update
 sudo apt install bind9 bind9-dnsutils kea-dhcp4-server nginx samba postfix \
