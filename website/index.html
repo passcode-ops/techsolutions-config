@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TechSolutions Ltd | Staff portal</title>
+<style>
+:root{color-scheme:light dark;--bg:#f3f7f9;--card:#fff;--ink:#12232e;--soft:#4a606d;--teal:#0f4c5c;--sun:#f2b134;--line:#cfdde3}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a21;--card:#15262f;--ink:#e6eff3;--soft:#a7bcc6;--line:#2b424e}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Ubuntu,"Segoe UI",system-ui,sans-serif}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+header{background:var(--teal);color:#fff;border-bottom:8px solid var(--sun);padding:20px 0 56px}
+nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-bottom:56px}
+nav b{margin-right:auto;font-size:1.2rem}
+a{color:inherit}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1;max-width:14ch;margin-bottom:16px}
+h2{font-size:1.6rem;margin:48px 0 12px}
+.door{display:grid;grid-template-columns:170px 1fr auto;gap:16px;align-items:center;background:var(--card);border-left:6px solid var(--sun);padding:18px 20px;margin-bottom:10px}
+.door p{color:var(--soft)}
+.btn{background:var(--teal);color:#fff;padding:8px 16px;border-radius:4px;text-decoration:none}
+table{width:100%;border-collapse:collapse;background:var(--card)}
+td,th{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+details{background:var(--card);padding:14px 20px;margin-bottom:8px}
+summary{cursor:pointer;font-weight:700}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+footer{color:var(--soft);padding:40px 0;font-size:.9rem}
+@media(max-width:640px){.door{grid-template-columns:1fr}.btn{justify-self:start}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<nav><b>TechSolutions Ltd</b><a href="#services">Services</a><a href="#email">Email setup</a><a href="#help">Help</a></nav>
+<h1>Welcome to TechSolutions Ltd</h1>
+<p>Your files, email and IT help in one place, on the company network.</p>
+</div></header>
+<main class="wrap">
+<h2 id="services">Company services</h2>
+<div class="door"><b>Shared files</b><p>Open \\files.techsolutions.lan\shared on Windows, or use the button on Linux.</p><a class="btn" href="smb://files.techsolutions.lan/shared">Open shared folder</a></div>
+<div class="door"><b>Email</b><p>Send and read company mail with any mail app.</p><a class="btn" href="#email">See email settings</a></div>
+<div class="door"><b>Server health</b><p>Live dashboard, for the administrator’s computer only.</p><a class="btn" href="http://192.168.10.2:3000">Open dashboard</a></div>
+
+<h2 id="email">Email setup</h2>
+<table>
+<tr><th>Setting</th><th>Value</th></tr>
+<tr><td>Incoming (IMAP)</td><td>mail.techsolutions.lan, port 993, SSL/TLS</td></tr>
+<tr><td>Outgoing (SMTP)</td><td>mail.techsolutions.lan, port 587, STARTTLS</td></tr>
+<tr><td>Username</td><td>Your account name, without @techsolutions.lan</td></tr>
+</table>
+
+<h2 id="help">Help</h2>
+<details><summary>I can’t open a company page</summary><p>Check that you are on the company network and your device is set to get its address automatically. Then reconnect.</p></details>
+<details><summary>My password is refused</summary><p>Stop after two tries, because repeated mistakes can block your device for a while. Ask the administrator to reset it.</p></details>
+<details><summary>I think something is wrong or unsafe</summary><p>Disconnect the device from the network and tell the administrator straight away.</p></details>
+<details><summary>Password rules</summary><p>Use at least 12 characters and don’t reuse a password from another service.</p></details>
+</main>
+<footer class="wrap">TechSolutions Ltd internal website. Built by Meshack Kimaro.</footer>
+</body>
+</html>
